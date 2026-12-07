@@ -1,3 +1,4 @@
+// ARKHE-ZERO | 51% Humano / 49% IA | CC BY-NC-ND 4.0 | 51/49/100 · ◯_● · Gobernanza algorítmica, propuesta, no coautoría
 /* ═══════════════════════════════════════════════════════
  *  ◢◤◥◣   K R O N O S   ·   A R K H E   ·   Z E R O   ◥◣◢◤
  *  ◯_●                                                 ◯_●

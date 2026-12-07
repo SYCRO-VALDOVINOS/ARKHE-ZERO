@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// ARKHE-ZERO | 51% Humano / 49% IA | CC BY-NC-ND 4.0 | 51/49/100 · ◯_● · Gobernanza algorítmica, propuesta, no coautoría
 /**
  * ═══════════════════════════════════════════════════════════════════
  *  ▓▒░ MARCO.MCP · ENTRY POINT · ARKHÉ ZERO ░▒▓
