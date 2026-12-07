@@ -16,7 +16,7 @@ export async function loadIndexZero() {
   try {
     const raw = await readFile(join(process.cwd(), manifestPath), 'utf8');
     manifest = JSON.parse(raw);
-  } catch (_err) {
+  } catch {
     // Fallback: construir desde env
     manifest = {
       index_zero: {
