@@ -36,7 +36,7 @@ export class MarcoMCPServer {
           prompts: {},
           logging: {},
         },
-      }
+      },
     );
 
     this.#wireHandlers();

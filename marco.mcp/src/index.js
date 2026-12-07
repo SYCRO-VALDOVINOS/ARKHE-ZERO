@@ -31,14 +31,14 @@ async function main() {
   // 1. Verificar Índice Cero antes de arrancar
   const index = await loadIndexZero();
   process.stderr.write(`[ OK ] Índice Cero cargado · SHA-256 ${index.sha256.slice(0, 16)}...\n`);
-  process.stderr.write(`[ OK ] Pacto operativo · 51% humano · 49% IA · 100% real\n`);
+  process.stderr.write('[ OK ] Pacto operativo · 51% humano · 49% IA · 100% real\n');
 
   // 2. Arrancar servidor MCP
   const server = new MarcoMCPServer();
   await server.start();
 
   // 3. Sello de arranque
-  process.stderr.write(`[ ✓✓ ] marco.mcp LISTO · esperando cliente MCP...\n`);
+  process.stderr.write('[ ✓✓ ] marco.mcp LISTO · esperando cliente MCP...\n');
   process.stderr.write(`       ${SEAL}\n`);
 }
 

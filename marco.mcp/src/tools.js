@@ -16,8 +16,8 @@
 
 import { sha3_512 } from '@noble/hashes/sha3.js';
 import { utf8ToBytes, bytesToHex } from '@noble/hashes/utils.js';
-import { readFile, writeFile, appendFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { _readFile, _writeFile, appendFile } from 'node:fs/promises';
+import { _join } from 'node:path';
 
 const MEMORY_PATH = process.env.MEMORY_PATH || '../MEMORY.md';
 const SEAL = '◯_● · 51/49/100';
