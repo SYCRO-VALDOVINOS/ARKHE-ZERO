@@ -1,0 +1,39 @@
+{
+  "proyecto": "ARKHE-ZERO",
+  "gobernanza": "51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal",
+  "estado_gobernanza": "[PROPUESTA]",
+  "seudonimo_publico": "ARKHE-ZERO",
+  "identidad_hash_salt": "816f647402a59165da2d2d060b968444f1428655e8c9d3051c4df42f82a48f0b",
+  "salt_publico": "59067ef634b668506cbf882b06a07eb5",
+  "prompts": [
+    {
+      "prompt": "ejemplo prompt 1",
+      "iteracion": 1
+    },
+    {
+      "prompt": "ejemplo prompt 2",
+      "iteracion": 2
+    }
+  ],
+  "iteraciones": 2,
+  "decisiones_humanas": [
+    {
+      "decision": "estructura elegida por humano",
+      "por": "humano"
+    },
+    {
+      "decision": "IA propuso, humano rechazo",
+      "por": "humano"
+    }
+  ],
+  "timestamps": {
+    "creado": "2026-11-30T03:35:00.689535+00:00"
+  },
+  "hashes": {
+    "original_sha256": "6b1fb0306a9965552b0064a8217a8ea675add2ae74a85c4b122d37d448325903",
+    "limpio_sha256": "6b1fb0306a9965552b0064a8217a8ea675add2ae74a85c4b122d37d448325903"
+  },
+  "cifrado_modo": "ML-KEM-768 + AES-256-GCM hibrido verificado",
+  "version_completa_cifrada": "/data/data/com.termux/files/home/arkhe-zero/salida/version_completa.enc.json",
+  "nota": "Version completa cifrada solo para tramite legal. Lo publico usa hash con salt."
+}

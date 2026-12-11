@@ -1,0 +1,59 @@
+{
+  "report_version": "arkhe-audit/1.0",
+  "generated_at": "2026-11-27T18:59:22.955Z",
+  "scope": "ARKHE-ZERO PCS v1 - Fase 3 Cumplimiento",
+  "governance": {
+    "ai_pct": 49,
+    "human_pct": 51,
+    "model": "PCS-51-49",
+    "human_author": "Marco Antonio Rojas Valdovinos",
+    "ai_agents": [
+      {
+        "name": "arkhe-architect-agent",
+        "role": "canonical-schema-and-crypto-verification"
+      }
+    ]
+  },
+  "evidencia_tecnica": {
+    "integridad_bytes": "SHA-256 verificado - pcs-v1-valid.json PASS",
+    "firma_clasica": "Ed25519 RFC 8032 verificado",
+    "firma_postcuantica": "ML-DSA-65 NIST FIPS 204 verificado - len 4412",
+    "canonicalizacion": "RFC 8785 JCS verificado",
+    "interoperabilidad": "W3C VC 2.0 verificado - vc-v1-valid.json PASS",
+    "merkle_root_sha256": "c97d0e69cb2f3234fef3399231ed700394da6d879ca5be23f815260102104004",
+    "leaves_sha256": [
+      "afb5a1a000889b22aed826eb5acc96a9daa00ef0d1635924a11db487fbbb317c",
+      "9246c2fd8fa6a4bfd0bb6d03ef8ba02105d390182c6144d1f89ebf6a410a4750"
+    ],
+    "leaves_desc": [
+      "sha256(pcs-v1-valid.json completo)",
+      "sha256(vc-v1-valid.json completo)"
+    ],
+    "canonical_payload_sha256": "c9ccdd224b8abfef1e5b8c81ddc29a3d7eed82ab7cf9107c24769334c8f8bccd",
+    "signature_bundle_sha256": "656bd85204217869e5e64840fdf91b98815b2015851e2970525f119c66cdd380"
+  },
+  "transparencia_ia": {
+    "norma": "EU AI Act Art. 50 - Transparencia",
+    "declaracion": "Este artefacto fue co-creado por humano (51%) e IA (49%). La IA generó borrador técnico, el humano aprobó y firmó.",
+    "humano_responsable": "Marco Antonio Rojas Valdovinos",
+    "agentes_ia": [
+      {
+        "name": "arkhe-architect-agent",
+        "role": "canonical-schema-and-crypto-verification"
+      }
+    ],
+    "decision_humana": "APROBADO_POR_HUMANO"
+  },
+  "constancia_legal": {
+    "status": "NO_EMITIDA",
+    "explicacion": "ARKHE-ZERO genera evidencia tecnica privada. No otorga fecha cierta ni fe publica por si solo.",
+    "para_fecha_cierta": "Conectar anchoring.rfc3161_tsa a PSC acreditado SE (NOM-151) o QTSA EU Trusted List (eIDAS)",
+    "anchoring_actual": {
+      "rfc3161_tsa": {
+        "status": "unanchored_local_only",
+        "anchored_digest_sha256": "656bd85204217869e5e64840fdf91b98815b2015851e2970525f119c66cdd380"
+      }
+    },
+    "input_para_tsa": "656bd85204217869e5e64840fdf91b98815b2015851e2970525f119c66cdd380"
+  }
+}

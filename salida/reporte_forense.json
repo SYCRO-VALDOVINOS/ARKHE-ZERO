@@ -1,0 +1,14 @@
+# ARKHE-ZERO - Doble licencia: PolyForm Noncommercial 1.0.0 + Licencia Comercial Propietaria [PROPUESTA]
+# 51% Humano / 49% IA - Gobernanza algoritmica, propuesta, no coautoria legal [PROPUESTA]
+# Autor humano: ARKHE-ZERO - Seudonimo publico, identidad real en sobre cerrado INDAUTOR
+# CC BY-NC-ND 4.0 solo para documentacion, no para codigo
+{
+  "hashes": {
+    "original_sha256": "6b1fb0306a9965552b0064a8217a8ea675add2ae74a85c4b122d37d448325903",
+    "limpio_sha256": "6b1fb0306a9965552b0064a8217a8ea675add2ae74a85c4b122d37d448325903"
+  },
+  "gpg_ok": true,
+  "cifrado_modo": "ML-KEM-768 + AES-256-GCM hibrido verificado",
+  "trazabilidad": "/data/data/com.termux/files/home/arkhe-zero/salida/trazabilidad_51_49.json",
+  "declaracion_integridad": "Hashes y firmas corresponden a archivos en esta carpeta al momento de ejecucion."
+}

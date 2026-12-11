@@ -1,0 +1,18 @@
+name: Guardian 03 Legal Header
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  legal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rechazar commit sin header
+        run: |
+          FALLO=0
+          for f in $(find . -type f -name "*.py" -o -name "*.js" -o -name "*.ts" -o -name "*.sh" | grep -v node_modules | grep -v ".git/"); do
+            if ! grep -q "ARKHE-ZERO" "$f"; then echo "FALTA HEADER: $f"; FALLO=1; fi
+            if ! grep -q "51% Humano" "$f"; then echo "FALTA SELLO 51/49: $f"; FALLO=1; fi
+          done
+          if [ "$FALLO" = "1" ]; then echo "FALLO: falta header o sello"; exit 1; fi
+          echo "OK Legal Header"

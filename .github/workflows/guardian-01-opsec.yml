@@ -1,0 +1,17 @@
+name: Guardian 01 OpSec
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  opsec:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Buscar secretos y tracking
+        run: |
+          if command -v gitleaks >/dev/null 2>&1; then gitleaks detect --source . --verbose || exit 1; else echo "AVISO: gitleaks no instalado, fallback grep"; fi
+          if grep -R -E -n "ghp_|gho_|github_pat_|AKIA[0-9A-Z]{16}|sk-[a-zA-Z0-9]{20,}|-----BEGIN.*PRIVATE KEY-----" --exclude-dir=.git --exclude=guardian-01-opsec.yml .; then echo "FALLO: secreto encontrado"; exit 1; fi
+          if grep -R -E -n "navigator\.sendBeacon|canvas\.toDataURL|localStorage.*token|tracking\.js" --exclude-dir=.git --exclude-dir=node_modules --exclude=guardian-01-opsec.yml .; then echo "FALLO: tracking encontrado"; exit 1; fi
+          echo "OK OpSec"

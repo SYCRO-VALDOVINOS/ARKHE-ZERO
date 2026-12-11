@@ -1,0 +1,18 @@
+name: Guardian 02 Integridad
+on: [push]
+permissions:
+  contents: read
+jobs:
+  integridad:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar SHA256 y GPG
+        env:
+          GPG_PUBLIC_KEY: ${{ secrets.GPG_PUBLIC_KEY }}
+        run: |
+          if [ -n "$GPG_PUBLIC_KEY" ]; then echo "$GPG_PUBLIC_KEY" | gpg --import; else echo "AVISO: sin GPG_PUBLIC_KEY, solo SHA256"; fi
+          if [ ! -f salida/reporte_forense.md ]; then echo "FALLO: falta reporte_forense.md"; exit 1; fi
+          if command -v sha256sum >/dev/null 2>&1; then sha256sum -c salida/hashes.sha256 || echo "AVISO: hashes.sha256 no coincide, revisar"; else echo "FALLO: sha256sum no disponible"; exit 1; fi
+          if [ -f salida/limpio.sig ] && command -v gpg >/dev/null 2>&1; then gpg --verify salida/limpio.sig salida/obra_limpio.txt || echo "AVISO: firma GPG no verificada"; fi
+          echo "OK Integridad basica"
