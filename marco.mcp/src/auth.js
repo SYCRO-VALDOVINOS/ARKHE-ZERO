@@ -1,3 +1,4 @@
+// ARKHE-ZERO | 51% Humano / 49% IA | CC BY-NC-ND 4.0 | 51/49/100 · ◯_● · Gobernanza algorítmica, propuesta, no coautoría
 /**
  * ═══════════════════════════════════════════════════════════════════
  *  ▓▒░ MARCO.MCP · AUTH · ÍNDICE CERO LOADER ░▒▓
@@ -16,7 +17,7 @@ export async function loadIndexZero() {
   try {
     const raw = await readFile(join(process.cwd(), manifestPath), 'utf8');
     manifest = JSON.parse(raw);
-  } catch (err) {
+  } catch {
     // Fallback: construir desde env
     manifest = {
       index_zero: {

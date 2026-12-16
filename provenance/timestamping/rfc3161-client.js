@@ -1,3 +1,4 @@
+// ARKHE-ZERO | 51% Humano / 49% IA | CC BY-NC-ND 4.0 | 51/49/100 · ◯_● · Gobernanza algorítmica, propuesta, no coautoría
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  *  ▓▒░ PROVENANCE · TSA RFC 3161 CLIENT · ARKHÉ ZERO ░▒▓
