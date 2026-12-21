@@ -7,7 +7,7 @@ export default function Verificar() {
       <p>1. Pega el hash que te dieron al preservar.</p>
       <p>2. Si el hash coincide, te sale PASS. Si no, FAIL.</p>
       <form action="/api/verificar" method="get">
-        <input name="hash" placeholder="Pega tu hash aqui" style={{width: '100%', padding: 12}} />
+        <input name="hash" placeholder="Pega tu hash aquí" style={{width: '100%', padding: 12}} />
         <button style={{marginTop: 12, padding: '12px 20px'}}>Verificar ahora</button>
       </form>
       <p style={{marginTop: 24}}>Fundador: Marco Antonio Rojas Valdovinos - marco.a.rojas.v@hotmail.com</p>
