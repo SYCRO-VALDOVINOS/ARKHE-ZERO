@@ -1,10 +1,13 @@
 {
-  "name": "arkhe-zero",
+  "name": "sycro-valdovinos",
   "version": "1.0.0",
   "private": true,
   "license": "Apache-2.0",
   "type": "module",
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "vectors": "node scripts/generate-and-verify-vectors.mjs",
     "vectors:verify": "node scripts/generate-and-verify-vectors.mjs --verify-only",
     "verify:py": "python packages/core/verify.py spec/test-vectors/pcs-v1-valid.json spec/test-vectors/pcs-v1-tampered.json",
@@ -13,6 +16,9 @@
   "dependencies": {
     "@noble/curves": "^1.8.0",
     "@noble/hashes": "^1.7.0",
-    "@noble/post-quantum": "^0.4.0"
+    "@noble/post-quantum": "^0.4.0",
+    "next": "^14.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   }
 }
