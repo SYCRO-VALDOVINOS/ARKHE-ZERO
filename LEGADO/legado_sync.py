@@ -91,4 +91,17 @@ def menu():
             else: print("Cancelado por humano - No se importó nada.")
         elif op=="3": break
         else: print("Opción inválida - FAIL-closed")
-if __name__=="__main__": menu()
+if __name__=="__main__":
+    import sys
+    # Uso: python3 legado_sync.py importar <ruta.zip> SI
+    # Uso: python3 legado_sync.py exportar
+    # Sin esto, el menú con 2 input() seguidos se traba cuando pegas en Termux
+    if len(sys.argv) >= 2 and sys.argv[1] == "exportar":
+        exportar()
+    elif len(sys.argv) >= 4 and sys.argv[1] == "importar" and sys.argv[3] == "SI":
+        importar(sys.argv[2])
+    elif len(sys.argv) >= 2 and sys.argv[1] == "importar":
+        print("Para importar, usa: python3 ~/LEGADO/legado_sync.py importar <ruta.zip> SI")
+        print("Sin SI, no se importa nada. FAIL-closed.")
+    else:
+        menu()
