@@ -3,3 +3,5 @@ private_key.pem
 ed25519_test_private_key.pem
 *.pem
 *sec.bin
+attestor_private_key.pem
+*.pem
