@@ -1,0 +1,9 @@
+# LEGADO - Nunca subir secretos
+*.pem
+*sec.bin
+*.key
+.env
+__pycache__/
+*.tmp
+respaldos/
+# Respaldos se guardan aparte, no en git, porque son copias locales
